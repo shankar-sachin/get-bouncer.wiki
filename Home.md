@@ -1,1 +1,37 @@
-Welcome to the get-bouncer wiki!
+<!-- generated from docs/README.md -->
+# Bouncer documentation
+
+Bouncer runs open models on your own computer, so chats and files stay local. These pages cover how to install it, how to use each part, and where to get help.
+
+## Start
+
+- [Getting started](Getting-started): install, first launch, your first model and your first chat.
+- [Install](Install-Bouncer): one-line installers, manual downloads, checksums and uninstalling.
+- [Updates](Updates): how Bouncer gets new versions on each system.
+- [System requirements](System-requirements): supported systems, memory and graphics backends.
+
+## Use Bouncer
+
+- [Chat](Chat): talk with a model you have loaded.
+- [Rebound](Rebound): make bots, each with its own room of chats.
+- [Bouncer Code](Bouncer-Code): work on a folder with a model, with changes you review before they apply.
+- [Scheduled tasks](Scheduled-tasks): run a prompt in a folder later, and review its changes.
+- [IDE](Bouncer-IDE): edit a folder in an editor, with Bouncer Code docked beside it.
+- [Models](Models): find, download, load and tune models.
+
+## Reference
+
+- [Slash commands](Slash-commands): change settings from the keyboard.
+- [Keyboard shortcuts](Keyboard-shortcuts): every shortcut in one place.
+- [File formats](File-formats): the `.bcn`, `.bml` and `.bproj` files.
+- [Settings](Settings): appearance, experience, engine, Hugging Face and hardware.
+- [Privacy](Privacy): what stays on your machine and what connects to the internet.
+
+## Help
+
+- [Troubleshooting](Troubleshooting): fixes for installs, downloads, models and updates.
+- [FAQ](Frequently-asked-questions): short answers to common questions.
+
+## Build
+
+- [Plugins](Plugins): planned. The guide will arrive when plugins are available.

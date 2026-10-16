@@ -1,0 +1,30 @@
+<!-- generated from docs/ (sidebar) -->
+**[Home](Home)**
+
+**Start**
+- [Getting started](Getting-started)
+- [Install Bouncer](Install-Bouncer)
+- [Updates](Updates)
+- [System requirements](System-requirements)
+
+**Use Bouncer**
+- [Chat](Chat)
+- [Rebound](Rebound)
+- [Bouncer Code](Bouncer-Code)
+- [Scheduled tasks](Scheduled-tasks)
+- [Bouncer IDE](Bouncer-IDE)
+- [Models](Models)
+
+**Reference**
+- [Slash commands](Slash-commands)
+- [Keyboard shortcuts](Keyboard-shortcuts)
+- [File formats](File-formats)
+- [Settings](Settings)
+- [Privacy](Privacy)
+
+**Help**
+- [Troubleshooting](Troubleshooting)
+- [Frequently asked questions](Frequently-asked-questions)
+
+**Build**
+- [Plugins](Plugins)
