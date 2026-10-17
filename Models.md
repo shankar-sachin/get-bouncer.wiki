@@ -3,7 +3,7 @@
 
 Bouncer runs open models in the GGUF format. The Marketplace finds them on Hugging Face, downloads them into your library, and loads them for chat and coding. This page covers each part of that flow.
 
-![A model page in the Marketplace, with its quantizations and fit for this machine](https://raw.githubusercontent.com/shankar-sachin/get-bouncer/main/docs/images/model-detail-light.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shankar-sachin/get-bouncer/main/docs/images/model-detail-obsidian.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shankar-sachin/get-bouncer/main/docs/images/model-detail-light.png"><img src="https://raw.githubusercontent.com/shankar-sachin/get-bouncer/main/docs/images/model-detail-light.png" alt="A model page in the Marketplace, with its quant picker and model card" /></picture>
 
 ## Find a model
 
