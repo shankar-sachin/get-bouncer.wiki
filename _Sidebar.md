@@ -14,6 +14,7 @@
 - [Scheduled tasks](Scheduled-tasks)
 - [Bouncer IDE](Bouncer-IDE)
 - [Models](Models)
+- [Cloud providers](Cloud-providers)
 
 **Reference**
 - [Slash commands](Slash-commands)

@@ -20,6 +20,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 - [Scheduled tasks](Scheduled-tasks): run a prompt in a folder later, and review its changes.
 - [IDE](Bouncer-IDE): edit a folder in an editor, with Bouncer Code docked beside it.
 - [Models](Models): find, download, load and tune models.
+- [Cloud providers](Cloud-providers): use Anthropic, OpenAI or OpenRouter models next to local ones.
 
 ## Reference
 
