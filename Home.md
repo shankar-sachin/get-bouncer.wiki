@@ -22,6 +22,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 - [Models](Models): find, download, load and tune models.
 - [Cloud providers](Cloud-providers): use Anthropic, OpenAI or OpenRouter models next to local ones.
 - [Terminal](Bouncer-in-the-terminal): the `bouncer` command, with a guide for Ollama and Claude Code users.
+- [Account](Account): optional sign-in with GitHub, Google or an emailed code, and your profile.
 
 ## Reference
 
