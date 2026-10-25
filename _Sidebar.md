@@ -31,4 +31,5 @@
 - [Plugins](Plugins)
 
 **More**
+- [Bouncer in the terminal](Bouncer-in-the-terminal)
 - [Why can't Bouncer find models from other providers?](Why-can't-Bouncer-find-models-from-other-providers)
