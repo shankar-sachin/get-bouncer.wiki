@@ -16,6 +16,8 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 
 - [Chat](Chat): talk with a model you have loaded.
 - [Rebound](Rebound): make bots, each with its own room of chats.
+- [Lab](Lab): send one prompt to several models, compare them side by side and rate them blind.
+- [Skills](Skills): reusable instructions that Chat, Rebound and Bouncer Code load when a task needs them.
 - [Bouncer Code](Bouncer-Code): work on a folder with a model, with changes you review before they apply.
 - [Scheduled tasks](Scheduled-tasks): run a prompt in a folder later, and review its changes.
 - [IDE](Bouncer-IDE): edit a folder in an editor, with Bouncer Code docked beside it.
