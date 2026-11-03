@@ -18,6 +18,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 - [Rebound](Rebound): make bots, each with its own room of chats.
 - [Lab](Lab): send one prompt to several models, compare them side by side and rate them blind.
 - [Skills](Skills): reusable instructions that Chat, Rebound and Bouncer Code load when a task needs them.
+- [Workflows](Workflows): chain models, tools and agents into steps, and run them on demand, on a schedule, from Rebound or the terminal.
 - [Bouncer Code](Bouncer-Code): work on a folder with a model, with changes you review before they apply.
 - [Scheduled tasks](Scheduled-tasks): run a prompt in a folder later, and review its changes.
 - [IDE](Bouncer-IDE): edit a folder in an editor, with Bouncer Code docked beside it.
@@ -31,7 +32,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 
 - [Slash commands](Slash-commands): change settings from the keyboard.
 - [Keyboard shortcuts](Keyboard-shortcuts): every shortcut in one place.
-- [File formats](File-formats): the `.bcn`, `.bml` and `.bproj` files.
+- [File formats](File-formats): the `.bcn`, `.bml`, `.bproj` and `.bflow` files.
 - [Settings](Settings): appearance, experience, engine, Hugging Face and hardware.
 - [Privacy](Privacy): what stays on your machine and what connects to the internet.
 
