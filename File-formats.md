@@ -215,7 +215,7 @@ A workflow file holds one [workflow](Workflows):
 
 ## Bouncer package (.bcr.json)
 
-A package file holds one model with its load options and preset, for [bcr](Packages-(bcr)). Install it with `bcr install file.bcr.json` or **install from file** in the Marketplace's packages view. [Packages](Packages-(bcr)#the-package-file) describes its fields; it carries `"format": "bouncer.package"` and `"schema": 1`.
+A package file holds one model with its load options and preset, for [bcr](Packages-(bcr)). Install it with `bcr install file.bcr.json` or **install from file** in the Marketplace's Packages tab. [Packages](Packages-(bcr)#the-package-file) describes its fields; it carries `"format": "bouncer.package"` and `"schema": 1`.
 
 ## Versions
 
