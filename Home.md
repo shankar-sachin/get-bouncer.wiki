@@ -23,6 +23,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 - [Scheduled tasks](Scheduled-tasks): run a prompt in a folder later, and review its changes.
 - [IDE](Bouncer-IDE): edit a folder in an editor, with Bouncer Code docked beside it.
 - [Models](Models): find, download, load and tune models.
+- [Packages (bcr)](Packages-(bcr)): install a model with the settings it runs best with, in the app or with `bcr`.
 - [Cloud providers](Cloud-providers): use Anthropic, OpenAI or OpenRouter models next to local ones.
 - [Terminal](Bouncer-in-the-terminal): the `bouncer` command, with a guide for Ollama and Claude Code users.
 - [Account](Account): optional sign-in with GitHub, Google or an emailed code, your profile and your devices.
@@ -32,7 +33,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 
 - [Slash commands](Slash-commands): change settings from the keyboard.
 - [Keyboard shortcuts](Keyboard-shortcuts): every shortcut in one place.
-- [File formats](File-formats): the `.bcn`, `.bml`, `.bproj` and `.bflow` files.
+- [File formats](File-formats): the `.bcn`, `.bml`, `.bproj` and `.bflow` files, and `.bcr.json` packages.
 - [Settings](Settings): appearance, experience, engine, Hugging Face and hardware.
 - [Privacy](Privacy): what stays on your machine and what connects to the internet.
 

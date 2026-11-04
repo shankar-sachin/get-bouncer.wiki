@@ -32,6 +32,7 @@
 
 **More**
 - [Account](Account)
+- [Packages (bcr)](Packages-(bcr))
 - [Bouncer in the terminal](Bouncer-in-the-terminal)
 - [Lab](Lab)
 - [Why can't Bouncer find models from other providers?](Why-can't-Bouncer-find-models-from-other-providers)
