@@ -13,6 +13,7 @@
 - [Bouncer Code](Bouncer-Code)
 - [Scheduled tasks](Scheduled-tasks)
 - [Bouncer IDE](Bouncer-IDE)
+- [Bouncer Studio](Bouncer-Studio)
 - [Models](Models)
 - [Cloud providers](Cloud-providers)
 

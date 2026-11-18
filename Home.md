@@ -22,6 +22,7 @@ Bouncer runs open models on your own computer, so chats and files stay local. Th
 - [Bouncer Code](Bouncer-Code): work on a folder with a model, with changes you review before they apply.
 - [Scheduled tasks](Scheduled-tasks): run a prompt in a folder later, and review its changes.
 - [IDE](Bouncer-IDE): edit a folder in an editor, with Bouncer Code docked beside it.
+- [Studio](Bouncer-Studio): documents, decks, spreadsheets and designs made with a model; a deck from a document, and a design as code.
 - [Models](Models): find, download, load and tune models.
 - [Packages (bcr)](Packages-(bcr)): install a model with the settings it runs best with, in the app or with `bcr`.
 - [Plugins](Plugins): add skills, slash commands, presets, workflows and MCP servers from the plugin index, a file or a URL.
