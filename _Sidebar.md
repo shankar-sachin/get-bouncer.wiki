@@ -39,4 +39,5 @@
 - [Why can't Bouncer find models from other providers?](Why-can't-Bouncer-find-models-from-other-providers)
 - [Skills](Skills)
 - [Sync](Sync)
+- [Teams](Teams)
 - [Workflows](Workflows)
